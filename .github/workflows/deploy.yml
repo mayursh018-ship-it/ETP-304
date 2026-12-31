@@ -19,4 +19,4 @@ jobs:
           echo "Deployment approved!"
           echo "Deploying to production environment"
           cat index.html
-          echo "Deployment Successful!"
+          echo "Deployment Successful"
