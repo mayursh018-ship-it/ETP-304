@@ -1,0 +1,22 @@
+name: Manual Approval Deployment
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    environment:
+      name: production
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Deploy Application
+        run: |
+          echo "Deployment approved!"
+          echo "Deploying to production environment"
+          cat index.html
+          echo "Deployment Successful!"
